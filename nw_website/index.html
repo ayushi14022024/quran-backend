@@ -1,0 +1,535 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <title>QURAN Website</title>
+  <base href="/quran/web/">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="icon" type="image/x-icon" href="../web/assets/images/qaari_logo_2.png">
+
+ 
+
+
+
+
+<!-- quran css here start -->
+ <!-- <link rel="stylesheet" href="../web/assets/css/demo.css"> -->
+<link rel="stylesheet" href="../web/assets/css/all.min.css">
+<link rel="stylesheet" href="../web/assets/css/flaticon.css">
+<link rel="stylesheet" href="../web/assets/css/animate.min.css">
+<link rel="stylesheet" href="../web/assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="../web/assets/css/jquery.fancybox.min.css">
+<link rel="stylesheet" href="../web/assets/css/jquery.bootstrap-touchspin.min.css">
+<link rel="stylesheet" href="../web/assets/css/perfect-scrollbar.css">
+<link rel="stylesheet" href="../web/assets/css/slick.css">
+<link rel="stylesheet" href="../web/assets/css/style.css">
+<link rel="stylesheet" href="../web/assets/css/responsive.css">
+<link rel="stylesheet" href="../web/assets/css/color.css">
+
+<link rel="stylesheet" href="../web/assets/css/main.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- quran css here end -->
+
+<!-- for video calling icon css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+<!-- <link rel="stylesheet" type="text/css"  href="../web/assets/css/cookieconsent.min.css" />
+<link rel="stylesheet" media="screen" href="../web/assets/css/demo_instructor.css" />  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.9dbc3e8f101dc7fb.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.9dbc3e8f101dc7fb.css"></noscript></head>
+
+<body>
+  <div id="app"></div>
+  <app-root></app-root>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- --------------------------------------------------------------------------------------- -->
+
+<!-- quran css here start -->
+
+
+  <script src="../web/assets/js/jquery.min.js"></script>
+  <script src="../web/assets/js/popper.min.js"></script>
+  <script src="../web/assets/js/bootstrap.min.js"></script>
+  <script src="../web/assets/js/wow.min.js"></script>
+  <script src="../web/assets/js/counterup.min.js"></script>
+  <script src="../web/assets/js/jquery.fancybox.min.js"></script>
+  <script src="../web/assets/js/jquery.bootstrap-touchspin.min.js"></script>
+  <script src="../web/assets/js/perfect-scrollbar.min.js"></script>
+  <script src="../web/assets/js/musicplayer-min.js"></script>
+  <script src="../web/assets/js/custom-scripts.js"></script>
+  <script src="../web/assets/js/main.js"></script>
+  <script src="../web/assets/js/slick.min.js"></script>
+  <script>
+    function openCity(evt, cityName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(cityName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+</script>
+
+<script>
+
+  $(function () {
+      $("#btnAdd").bind("click", function () {
+          var div = $("<tr />");
+          div.html(GetDynamicTextBox(""));
+          $("#TextBoxContainer").append(div);
+      });
+      $("body").on("click", ".remove", function () {
+          $(this).closest("tr").remove();
+      });
+  });
+  function GetDynamicTextBox(value) {
+      return '<div class="row"> <div class="form-group col-md-3">  <label class="label_reg_shi">Employer Name:</label><input name = "DynamicTextBox" placeholder="Employer Name" type="text" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-3">  <label class="label_reg_shi">From Start Date:</label><input name = "DynamicTextBox" placeholder="From Start Date" type="date" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-3">  <label class="label_reg_shi">To End Date:</label> <input name = "DynamicTextBox" placeholder="To End Date" type="date" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-3">  <label class="label_reg_shi">Delete:</label><br><button type="button" class="btn btn-danger remove"><i class="fa fa-trash"></i></button></div></div>'
+  }
+  </script>
+    <script>
+
+      $(function () {
+          $("#btnAdd1").bind("click", function () {
+              var div = $("<tr />");
+              div.html(GetDynamicTextBoxx(""));
+              $("#TextBoxContainer1").append(div);
+          });
+          $("body").on("click", ".remove", function () {
+              $(this).closest("tr").remove();
+          });
+      });
+      function GetDynamicTextBoxx(value) {
+          return '<div class="row"> <div class="form-group col-md-3">  <label class="label_reg_shi">Title:</label><input name = "DynamicTextBox" placeholder="Title" type="text" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-3">  <label class="label_reg_shi">End Date:</label><input name = "DynamicTextBox" placeholder="From Start Date" type="date" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-5">  <label class="label_reg_shi">Details:</label> <textarea name = "DynamicTextBox" placeholder="write here" type="text" rows="3" value = "' + value + '" class="form-control"></textarea></div>' + '<div class="form-group col-md-1">  <label class="label_reg_shi">Delete:</label><br><button type="button" class="btn btn-danger remove"><i class="fa fa-trash"></i></button></div></div>'
+      }
+      </script>
+        <script>
+
+          $(function () {
+              $("#btnAdd2").bind("click", function () {
+                  var div = $("<tr />");
+                  div.html(GetDynamicTextBoxxx(""));
+                  $("#TextBoxContainer2").append(div);
+              });
+              $("body").on("click", ".remove", function () {
+                  $(this).closest("tr").remove();
+              });
+          });
+          function GetDynamicTextBoxxx(value) {
+              return '<div class="row"> <div class="form-group col-md-6">  <label class="label_reg_shi">Title:</label><input name = "DynamicTextBox" placeholder="Title" type="text" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-6">  <label class="label_reg_shi">End Date:</label><input name = "DynamicTextBox" placeholder="From Start Date" type="date" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-6">  <label class="label_reg_shi">Upload Ijazah Document:</label><input name = "DynamicTextBox" placeholder="" type="file" value = "' + value + '" class="form-control" /><span class="alerttext">(Only JPG and PNG image files are allowed)</span></div>' + '<div class="form-group col-md-5">  <label class="label_reg_shi">Details:</label> <textarea name = "DynamicTextBox" placeholder="write here" type="text" rows="3" value = "' + value + '" class="form-control"></textarea></div>' + '<div class="form-group col-md-1">  <label class="label_reg_shi">Delete:</label><br><button type="button" class="btn btn-danger remove"><i class="fa fa-trash"></i></button></div></div>'
+          }
+
+          $(function () {
+              $("#btnAdd3").bind("click", function () {
+                  var div = $("<tr />");
+                  div.html(GetDynamicTextBoxxxx(""));
+                  $("#TextBoxContainer3").append(div);
+              });
+              $("body").on("click", ".remove", function () {
+                  $(this).closest("tr").remove();
+              });
+          });
+          function GetDynamicTextBoxxxx(value) {
+              return '<div class="row"> <div class="form-group col-md-3">  <label class="label_reg_shi">Start At::</label><input name = "DynamicTextBox" placeholder="12:00 PM" type="text" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-3">  <label class="label_reg_shi">End At:</label><input name = "DynamicTextBox" placeholder="12:00 PM" type="text" value = "' + value + '" class="form-control" /></div>' + '<div class="form-group col-md-4">  <label class="label_reg_shi">Day:</label><select name="" class="form-control"><option> Select Day</option><option> Sunday</option><option> Monday</option><option> Tuesday</option><option> Wednesday</option><option> Thursday</option><option> Friday</option><option> Saturday</option></select></div>'  + '<div class="form-group col-md-2">  <label class="label_reg_shi">Remove Day:</label><br><button type="button" class="btn btn-danger remove"><i class="fa fa-trash"></i></button></div></div>'
+          }
+          </script>
+
+<!-- quran css here end -->
+
+<script>
+  $(document).ready(function () {
+    // append plus symbol to every list item that has children
+    $('#mobile-nav .parent').append('<span class="open-menu fa fa-plus"></span');
+
+    // fix non-scrolling overflow issue on mobile devices
+    $('#mobile-nav > ul').wrap('<div class="overflow"></div>');
+    $(window).on('load resize', function () {
+      var vph = $(window).height();
+      $('.overflow').css('max-width', vph);
+    });
+
+    // global variables
+    var menu = $('.overflow > ul');
+    var bg = $('html, body');
+
+    // toggle background scrolling
+    function bgScrolling() {
+      if (menu.hasClass('open')) {
+        $(".open").css('display', 'block');
+        bg.css({
+          'overflow-x': 'hidden',
+          'height': '100%',
+        });
+      } else {
+        bg.css({
+          'overflow-x': 'visible',
+          'height': 'auto',
+        });
+      }
+    }
+
+    // menu button click events
+    $('.menu-button').on('click', function (e) {
+      e.preventDefault();
+      menu.toggleClass('open');
+      if (menu.hasClass('open')) {
+        $('#mobile-nav').css('width', '100%');
+        $('#mobile-nav').css('z-index', '');
+      } else {
+        $('#mobile-nav').css('width', '0');
+      }
+      $(this).children().toggleClass('fa-reorder fa-remove');
+      bgScrolling();
+    });
+
+    // list item click events
+    $('.open-menu').on('click', function (e) {
+      e.preventDefault();
+      $(this).prev('ul').slideToggle(250);
+      $(this).toggleClass('rotate');
+    });
+  });
+</script>
+
+<script>
+  $(document).ready(function () {
+    $('.dropdown-toggle').click(function () {
+      $(this).next('.dropdown-menu').slideToggle();
+    });
+  });
+  $(document).ready(function () {
+    // Function to check the screen size and add/remove the attribute accordingly
+
+    if ($(window).width() < 768) {
+      $('.dropdown-toggle').attr('data-toggle', 'dropdown');
+    } else {
+      $('.dropdown-toggle').removeAttr('data-toggle');
+    }
+
+
+    // Initial check when the document is ready
+    // toggleDropdownAttribute();
+
+    // Check the screen size when the window is resized
+    $(window).resize(function () {
+      toggleDropdownAttribute();
+    });
+  });
+</script>
+
+
+
+
+<!-- classroom demo script -->
+
+
+
+<script src="https://static.opentok.com/v2/js/opentok.min.js"></script>
+<script src="https://js.pusher.com/4.1/pusher.min.js"></script>
+<script>
+  noorani_channel = ""
+  qaida_channel = ""
+  sync_text_editor_channel = ""
+  classroom_tab_channel = ""
+</script>
+<script>
+  $(function() {
+    $("form.msg-form").submit(function(e){
+      e.preventDefault();
+    });
+    $("form#new_document").submit(function(e){
+      e.preventDefault();
+    });
+    $('body').removeClass('hide_scroll');
+    $('#dimScreen .spinner').remove()
+    $('#dimScreen').fadeOut('slow', 'swing');
+  
+    $('#nav-id').click(function(){
+      $('.btn-nav').toggle('fast');
+    });
+  });
+  
+  $('#endcall').on('click', function() {
+    $('#CallMessagesModal').modal('show');
+  });
+  
+  $('.hide_student_quran_btn').on('click', function() {
+    if($.trim($('.hide_student_quran_btn .text').text()) == "Hide Student's Quran") {
+      $('.hide_student_quran_btn .text').text("Show Student's Quran");
+      $('#hide_student').click();
+    } else {
+      $('.hide_student_quran_btn .text').text("Hide Student's Quran");
+      $('#hide_student').click();
+    }
+  });
+  
+  $('.lock_student_controls_btn').on('click', function() {
+    if($.trim($('.lock_student_controls_btn .text').text()) == "Disable Student's Control") {
+      $('.lock_student_controls_btn .text').text("Enable Student's Control");
+      $('#lock_student_controls').click();
+    } else {
+      $('.lock_student_controls_btn .text').text("Disable Student's Control");
+      $('#lock_student_controls').click();
+    }
+  });
+  
+  // Bootstrap Tooltip
+  
+  $(document).ready(function(){
+    $(".toggle-tt1").click(function(){
+      $(".toggle-tth1").tooltip('toggle');
+    });
+    $(".toggle-tt2").click(function(){
+      $(".toggle-tth2").tooltip('toggle');
+    });
+    $(".toggle-tt3").click(function(){
+      $(".toggle-tth3").tooltip('toggle');
+    });
+    function find_coordinates(ev) {
+      var e = ev || window.event;
+  
+      if($(e.target).hasClass('next_quran_page') || $(e.target).hasClass('next_quran_page_button') || $(e.target).hasClass('prev_quran_page')  || $(e.target).hasClass('prev_quran_page_button'))
+        return false;
+  
+      var pageX = 0;
+      var pageY = 0;
+  
+      if (window.innerWidth)  //Not IE
+      {
+        pageX = window.pageXOffset;
+        pageY = window.pageYOffset;
+      }
+      else if (document.documentElement.scrollLeft || document.documentElement.scrollTop) //IE with doctype
+      {
+        pageX = document.documentElement.scrollLeft;
+        pageY = document.documentElement.scrollTop;
+      }
+      else if (document.body.scrollLeft || document.body.scrollTop) //IE with no doctype
+      {
+        pageX = document.body.scrollLeft;
+        pageY = document.body.scrollTop;
+      }
+  
+      var x = e.clientX + pageX;
+      var y = e.clientY + pageY;
+      _x = x / $(window).width();
+      _y = y / $(window).height();
+      move_pointer(_x, _y)
+    }
+    $("#div_result").unbind();
+    $("#whiteboard_tab").unbind();
+    $("#quran_tab").unbind();
+    $("#noorani_tab").unbind();
+    $("#uploads_tab").unbind();
+    $("#whiteboard_tab").click(function(event){
+      event.preventDefault();
+      $(this).tab('show');
+    });
+  
+    $("#quran_tab").click(function(event){
+      event.preventDefault();
+      $(this).tab('show');
+    });
+  
+    $("#noorani_tab").click(function(event){
+      event.preventDefault();
+      $(this).tab('show');
+    });
+  
+    $("#uploads_tab").click(function(event){
+      event.preventDefault();
+      $(this).tab('show');
+    });
+    var DELAY = 300, clicks = 0, timer = null;
+    $("#div_result").on("click", function(e){
+      clicks++;
+      if(clicks === 1) {
+        timer = setTimeout(function() {
+          find_coordinates(e);
+          clicks = 0;
+        }, DELAY);
+      } else {
+        clearTimeout(timer);
+        var selection = getSelectionId(e);
+        if(selection) {
+          $("#div_result span").removeClass('highlight');
+          $('#' + selection).addClass('highlight');
+        }
+        clicks = 0;
+      }
+    }).on("dblclick", function(e){
+      e.preventDefault();
+    });
+  });
+</script> 
+<!--
+ <script src="../web/assets/js/cookieconsent.min.js"></script>
+<script src="../web/assets/js/classroom.js"></script>
+<script src="../web/assets/js/screenshare-fcecad.js"></script>
+
+-->
+
+
+
+
+
+
+
+<script>
+function capitalizeFirstLetterforEachWord(inputElement) {
+    let words = inputElement.value.split(' ');
+    for (let i = 0; i < words.length; i++) {
+        words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1).toLowerCase();
+    }
+    inputElement.value = words.join(' ');
+}
+</script>
+ 
+
+  <script>
+    function emailsmallerLetter(input) {
+      // Get the current input value
+      let currentValue = input.value;
+
+      // Capitalize the first letter and convert the rest to lowercase
+      let formattedValue = currentValue.charAt(0).toLowerCase() + currentValue.slice(1).toLowerCase();
+
+      // Set the formatted value back to the input
+      input.value = formattedValue;
+    }
+  </script>
+
+  <script>
+    function onlyfirstcapitalLetter(input) {
+      // Get the current input value
+      let currentValue = input.value;
+
+      // Capitalize the first letter and convert the rest to lowercase
+      let formattedValue = currentValue.charAt(0).toUpperCase() + currentValue.slice(1)
+
+      // Set the formatted value back to the input
+      input.value = formattedValue;
+    }
+  </script>
+
+
+<script>
+  function call_ajax(url, data) {
+    data["authenticity_token"] = $("meta[name='csrf-token']").attr('content');
+    $.ajax({
+      url: url,
+      type: "POST",
+      data: data
+    });
+  }
+  
+  $(document).ready(function() {
+    bind_selectors();
+  
+    $.ajaxSetup({
+      headers: {
+        'X-CSRF-Token': $('meta[name="csrf-token"]').attr('content')
+      }
+    });
+  
+    function bind_selectors(){
+      $('#sura').change(function(){
+        call_ajax("/verses", {select_sura: $('#sura option:selected').val(),select_quran_text_type:$('#quran_text_type option:selected').val(), 'chnl' : ''});
+      });
+  
+      $('#aya').change(function(){
+        call_ajax("/verses", {select_sura: $('#sura option:selected').val(),select_verse:$('#aya option:selected').val(),select_quran_text_type:$('#quran_text_type option:selected').val(),'chnl':''});
+      });
+  
+      $('#juz').change(function(){
+        call_ajax("/verses", {select_sura: $('#sura option:selected').val(),select_verse:$('#aya option:selected').val(),select_juz:$('#juz option:selected').val(),select_quran_text_type:$('#quran_text_type option:selected').val(),'chnl':''});
+      });
+  
+      $('#quran_text_type').change(function(){
+        call_ajax("/verses", {select_sura: $('#sura option:selected').val(),select_verse:$('#aya option:selected').val(),select_quran_text_type:$('#quran_text_type option:selected').val(),'chnl':''});
+      });
+  
+      $(".next_quran_page").click(function(event){
+        event.preventDefault();
+        if($(this).attr('disabled')=='disabled')
+          return false;
+  
+        call_ajax("/verses", {
+          last_record_id: $(this).attr('last_record_id'),
+          select_quran_text_type: $('#quran_text_type option:selected').val(),
+          select_sura_next_prev: $('#sura option:selected').val(),
+          select_verse_next_prev: $('#aya option:selected').val(),
+          'chnl': '',
+          authenticity_token: $("meta[name='csrf-token']").attr('content'),
+          source: 'next_button'
+        });
+      });
+  
+      $(".prev_quran_page").click(function(event){
+        event.preventDefault();
+        if($(this).attr('disabled')=='disabled')
+          return false;
+  
+        call_ajax("/verses", {
+          first_record_id: $(this).attr('first_record_id'),
+          select_quran_text_type: $('#quran_text_type option:selected').val(),
+          select_sura_next_prev: $('#sura option:selected').val(),
+          select_verse_next_prev: $('#aya option:selected').val(),
+          'chnl': '',authenticity_token:$("meta[name='csrf-token']").attr('content'),
+          source: 'previous_button'
+        });
+      });
+  
+      $('#font_name').change(function(){
+        font = $('#font_name option:selected').val();
+        $('#quranText.quranText').css("font-family", font);
+      });
+  
+      $("#font_size").on('change keyup paste', function(e) {
+        $('#quranText.quranText').css("font-size", $(this).val() + "px");
+      });
+    }
+  });
+</script>
+
+
+
+<script src="runtime.1fb599ce9788225b.js" type="module"></script><script src="polyfills.47a508cad896b5e9.js" type="module"></script><script src="scripts.23d7ad5323d5e1a7.js" defer></script><script src="main.d91764cf1f9ad60b.js" type="module"></script>
+
+</body></html>
